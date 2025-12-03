@@ -1,0 +1,31 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f4f4;
+  text-align: center;
+  padding: 50px;
+}
+
+.game-container {
+  display: inline-block;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 10px;
+  margin-bottom: 20px;
+}
+
+.board div {
+  width: 100px;
+  height: 100px;
+  font-size: 2em;
+  background: #eee;
+  line-height: 100px;
+  cursor: pointer;
+  border-radius: 5px;
+}
